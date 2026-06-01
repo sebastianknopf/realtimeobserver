@@ -1,3 +1,5 @@
+Archived and transformed into new setup in [timeline](https://github.com/sebastianknopf/timeline).
+
 # realtimeobserver
 Python client for monitoring and logging of realtime data in passenger information systems using public data interfaces. 
 
